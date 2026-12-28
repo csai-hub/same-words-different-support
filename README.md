@@ -2,7 +2,7 @@
 
 Code and data for the following manuscript:
 
-> "Same Words, Different Support: How Voice Input and Emotional Valence Shape Support Strategies in Multimodal Large Language Models," manuscript, 2026. Author details are withheld during review.
+> "Same Words, Different Support: How Voice Input and Emotional Valence Shape Support Strategies in Multimodal Large Language Models," manuscript, 2026. 
 
 The study presents 597 naturalistic emotional utterances from the MSP-Podcast corpus to three multimodal large language models (GPT-4o, Gemini, and Qwen2.5-Omni) as text, as neutral synthesised speech (TTS voice), and as the original audio (natural voice). Each condition was run twice. A retrained SSP-BERT classifier labels the support strategy of every response.
 
